@@ -67,12 +67,6 @@ in
 
   nixpkgs.overlays = [
     (final: prev: {
-      # TODO: remove when nh uses rom >= 0.6.0 crate: https://github.com/manic-systems/rom/issues/110
-      nh = final.writeShellScriptBin "nh" ''
-        unset TMUX
-        exec ${lib.getExe prev.nh} "$@"
-      '';
-
       lixPackageSet = prev.lixPackageSets.lix_2_96.overrideScope (
         lixFinal: lixPrev: {
           lix = lixPrev.lix.overrideAttrs (o: {

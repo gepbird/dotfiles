@@ -159,6 +159,30 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/479368.diff"
       }
     },
+    "nixpkgs-patch-nh-4-5-1": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-NM4apcM1uzCcKsVFjmzsvxWp6czy5Jhr+6i116MBB8U=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594269.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594269.diff"
+      }
+    },
+    "nixpkgs-patch-nh-4-5-2": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-5kqw9ZXDWzo38Yf9byuNht5hNIyIwudbU0s5bgUP9qM=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594762.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594762.diff"
+      }
+    },
     "nixpkgs-patch-pipewire-auto-restart": {
       "flake": false,
       "locked": {
@@ -279,6 +303,8 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nixpkgs-patch-hytale-launcher": "nixpkgs-patch-hytale-launcher",
+        "nixpkgs-patch-nh-4-5-1": "nixpkgs-patch-nh-4-5-1",
+        "nixpkgs-patch-nh-4-5-2": "nixpkgs-patch-nh-4-5-2",
         "nixpkgs-patch-pipewire-auto-restart": "nixpkgs-patch-pipewire-auto-restart",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nur": "nur",
