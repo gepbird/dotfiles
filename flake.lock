@@ -118,11 +118,11 @@
         "nixpkgs": []
       },
       "locked": {
-        "lastModified": 1795345257,
-        "narHash": "sha256-p1dA8lUFQTLJfDI2gaTZQ+CcMKw3nxvyHNbwpVMy2rY=",
+        "lastModified": 1795952626,
+        "narHash": "sha256-OWdmQ/qRxmV4mm77AD/uJapJo11rqtjVoB0IZKKG21U=",
         "owner": "nix-community",
         "repo": "nix-index-database",
-        "rev": "905f3e6f1e78165e79457c0bbe7ec4b885a5fce1",
+        "rev": "c0407c1190fdae51c48d00ee363f04966700007d",
         "type": "github"
       },
       "original": {
@@ -133,11 +133,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "github"
       },
       "original": {
@@ -157,30 +157,6 @@
       "original": {
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/479368.diff"
-      }
-    },
-    "nixpkgs-patch-nh-4-5-1": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-NM4apcM1uzCcKsVFjmzsvxWp6czy5Jhr+6i116MBB8U=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594269.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594269.diff"
-      }
-    },
-    "nixpkgs-patch-nh-4-5-2": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-5kqw9ZXDWzo38Yf9byuNht5hNIyIwudbU0s5bgUP9qM=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594762.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594762.diff"
       }
     },
     "nixpkgs-patch-pipewire-auto-restart": {
@@ -249,11 +225,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795910628,
-        "narHash": "sha256-9K6gJonY7eiGlDcHRhCZhNVr2XyjglcaNeoLfj0k1UA=",
+        "lastModified": 1795984796,
+        "narHash": "sha256-KjFG9FQeNERUpRtYTsa12E2ya61w7ozUoHLKuaF005A=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "04b566412e8aa027993d5a8aa3879eb75b5a89eb",
+        "rev": "26101b2f68e6dbc1e87d4988a108aca0110f1655",
         "type": "github"
       },
       "original": {
@@ -303,8 +279,6 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nixpkgs-patch-hytale-launcher": "nixpkgs-patch-hytale-launcher",
-        "nixpkgs-patch-nh-4-5-1": "nixpkgs-patch-nh-4-5-1",
-        "nixpkgs-patch-nh-4-5-2": "nixpkgs-patch-nh-4-5-2",
         "nixpkgs-patch-pipewire-auto-restart": "nixpkgs-patch-pipewire-auto-restart",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nur": "nur",

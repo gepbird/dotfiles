@@ -18,14 +18,6 @@
       url = "https://github.com/NixOS/nixpkgs/pull/549706.diff";
       flake = false;
     };
-    nixpkgs-patch-nh-4-5-1 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/594269.diff";
-      flake = false;
-    };
-    nixpkgs-patch-nh-4-5-2 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/594762.diff";
-      flake = false;
-    };
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "";
