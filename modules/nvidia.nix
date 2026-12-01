@@ -18,7 +18,7 @@ self:
   hm-gep.home.packages =
     with pkgs;
     self.lib.maybeCachePackages self [
-      nvtopPackages.full
+      nvtop
     ];
 
   systemd.user.services.nvidia-settings = {
