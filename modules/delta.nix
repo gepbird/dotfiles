@@ -18,11 +18,11 @@ self:
     (final: prev: {
       delta = prev.delta.overrideAttrs (old: {
         patches = (old.patches or [ ]) ++ [
-          # TODO: remove when fixed: https://github.com/dandavison/delta/issues/2316
+          # TODO: remove when fix is released: https://github.com/dandavison/delta/issues/2316
           (prev.fetchpatch2 {
             name = "fix-crash-with-weird-utf-8-characters.patch";
-            url = "https://github.com/gepbird/delta/compare/3c2269c6b845913965575f11b0196d70ef5352f3...846042f67878eed142723911d8cadd2717fe47d2.patch?full_index=1";
-            hash = "sha256-vcMCPsl0oCmwDdkTklJQQaXnF9XVa2S6/cj0et/wmuk=";
+            url = "https://github.com/dandavison/delta/commit/3afadb35e1dac21186f926e1d4fb29136a3e1c9c.diff?full_index=1";
+            hash = "sha256-neMkulUkXG0n9qHVaDSjzRoiOOoGmegHYoNI0WNRGmQ=";
           })
         ];
       });
