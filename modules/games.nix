@@ -14,7 +14,6 @@ self:
     with pkgs;
     self.lib.maybeCachePackages self [
       heroic
-      hytale-launcher
       nur.repos.gepbird.drg-mint-notag
       osu-lazer-bin
       prismlauncher

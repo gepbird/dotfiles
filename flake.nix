@@ -10,10 +10,6 @@
       url = "github:gepbird/nixpkgs-patcher";
       #url = "/home/gep/nixpkgs-patcher";
     };
-    nixpkgs-patch-hytale-launcher = {
-      url = "https://github.com/NixOS/nixpkgs/pull/479368.diff";
-      flake = false;
-    };
     nixpkgs-patch-pipewire-auto-restart = {
       url = "https://github.com/NixOS/nixpkgs/pull/549706.diff";
       flake = false;
