@@ -159,6 +159,18 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/549706.diff"
       }
     },
+    "nixpkgs-patch-proton-lumo-code-init": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-PHXO+C3FU8k9I9mvmthrL3KkpMvW0z7dK2D41bvyEL4=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
+      }
+    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -267,6 +279,7 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nixpkgs-patch-pipewire-auto-restart": "nixpkgs-patch-pipewire-auto-restart",
+        "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nur": "nur",
         "nvim-gep": "nvim-gep",

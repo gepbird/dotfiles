@@ -21,6 +21,7 @@ self:
       claude-code
       codex
       pi-coding-agent
+      proton-lumo-code
       qwen-code
     ];
 }
