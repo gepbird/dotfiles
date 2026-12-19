@@ -84,12 +84,14 @@ with packages;
       sysl = "sudo systemctl start";
       syss = "sudo systemctl stop";
       jour = "journalctl -ru";
+      jourf = "journalctl -fu";
       sysut = "systemctl --user list-units --all | grep";
       sysui = "systemctl --user status";
       sysur = "systemctl --user restart";
       sysul = "systemctl --user start";
       sysus = "systemctl --user stop";
       jouru = "journalctl --user -ru";
+      jourfu = "journalctl --user -fu";
     };
 
     initContent = ''
