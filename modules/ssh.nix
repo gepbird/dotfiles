@@ -36,7 +36,7 @@ self:
     enableDefaultConfig = false;
     settings = {
       "*" = {
-        StrictHostKeyChecking = "no";
+        StrictHostKeyChecking = "accept-new";
         IdentityFile = "~/.ssh/id_ed25519";
       };
       "*.nix-community.org" = {
