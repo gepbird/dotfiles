@@ -31,7 +31,10 @@ self:
     settings = {
       "*" = {
         StrictHostKeyChecking = "accept-new";
-        IdentityFile = "~/.ssh/id_ed25519";
+        IdentityFile = [
+          "~/.ssh/id_mldsa44_ed25519"
+          "~/.ssh/id_ed25519"
+        ];
       };
       "*.nix-community.org" = {
         User = "gepbird";
