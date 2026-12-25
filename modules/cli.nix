@@ -21,11 +21,11 @@ self:
       dust
       exiftool
       eza
+      fastfetch
       fastmod
       fd
       ffmpeg
       file
-      freshfetch
       fzf
       gh
       glib # for gio trash
