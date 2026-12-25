@@ -118,6 +118,11 @@ with packages;
 
       set -o ignoreeof # disable ctrl+d to exit, useful when scrolling with it in tmux
 
+      # freeze tty settings: a program that leaves the terminal broken (e.g. -icrnl)
+      # can't make zsh adopt that state for every later command
+      # (symptom: Enter does nothing at sudo's password prompt); use `ttyctl -u` to change them
+      ttyctl -f
+
       bindkey -M vicmd '^h' beginning-of-line
       bindkey -M vicmd '^l' end-of-line
       forward-5-chars() { for _ in {1..5}; do zle forward-char; done }
