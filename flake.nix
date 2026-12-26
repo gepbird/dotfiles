@@ -18,8 +18,12 @@
       url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
       flake = false;
     };
-    nixpkgs-patch-delta-0-25-0 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/604369.diff";
+    nixpkgs-patch-fastmod-fix-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607461.diff";
+      flake = false;
+    };
+    nixpkgs-patch-gnustep-base-fix-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607236.diff";
       flake = false;
     };
     home-manager = {
