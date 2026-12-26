@@ -31,8 +31,8 @@ self:
         default_sort = "mem";
         columns = [
           "name"
+          "totalmem"
           "mem"
-          "swap"
           "cpu%"
           "gmem"
           "gpu%"
