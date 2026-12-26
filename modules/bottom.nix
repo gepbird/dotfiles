@@ -18,6 +18,7 @@ self:
       memory_graph = {
         legend_position = "left";
         short_gpu_names = true;
+        zswap = true;
       };
       network_graph = {
         legend_position = "left";
