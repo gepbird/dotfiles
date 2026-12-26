@@ -115,7 +115,14 @@ in
         "nix-command"
         "flakes"
         "derivation-memoization"
+        "auto-allocate-uids"
+        "cgroups"
       ];
+      extra-system-features = [
+        "uid-range"
+      ];
+      auto-allocate-uids = true;
+      use-cgroups = true;
       trusted-users = [
         "gep"
       ];
