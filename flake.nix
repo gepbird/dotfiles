@@ -22,10 +22,6 @@
       url = "https://github.com/NixOS/nixpkgs/pull/607461.diff";
       flake = false;
     };
-    nixpkgs-patch-gnustep-base-fix-build = {
-      url = "https://github.com/NixOS/nixpkgs/pull/607236.diff";
-      flake = false;
-    };
     nixpkgs-patch-bottom-0-16-0 = {
       url = "https://github.com/NixOS/nixpkgs/pull/607202.diff";
       flake = false;
