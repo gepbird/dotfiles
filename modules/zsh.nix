@@ -112,6 +112,10 @@ with packages;
         fi
       }
 
+      untangle() {
+        curl -s "https://plc.directory/$1" | jq .alsoKnownAs
+      }
+
       umask 002 # allow write for group
 
       ulimit -c 0 # prevent creating core dumps (with systemd-coredump disabled)
